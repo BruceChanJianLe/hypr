@@ -123,7 +123,7 @@ for key, dir in pairs(directions) do
 end
 
 -- Explicit monitor keys: ALT moves the window to the monitor that way; ALT + SHIFT focuses it.
-local monitor_dirs = { h = "l", j = "d", k = "u", l = "r" }
+local monitor_dirs = { h = "l", j = "d", k = "u", l = "r", left = "l", down = "d", up = "u", right = "r" }
 for key, dir in pairs(monitor_dirs) do
     hl.bind(mod .. " + ALT + " .. key,         hl.dsp.window.move({ monitor = dir }))
     hl.bind(mod .. " + ALT + SHIFT + " .. key, hl.dsp.focus({ monitor = dir }))
