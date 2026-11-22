@@ -144,6 +144,9 @@ hl.bind(mod .. " + P",            hl.dsp.focus({ workspace = "e-1" }), { descrip
 hl.bind(mod .. " + bracketright", hl.dsp.focus({ workspace = "r+1" }), { description = "Next workspace" })
 hl.bind(mod .. " + bracketleft",  hl.dsp.focus({ workspace = "r-1" }), { description = "Previous workspace" })
 
+-- Visit last workspace
+hl.bind("HYPR + semicolon", hl.dsp.focus({ workspace = "previous" }), { description = "Last workspace" })
+
 -- Scratchpad (special workspace).
 hl.bind(mod .. " + S",         hl.dsp.workspace.toggle_special("scratch"),             { description = "Toggle scratchpad" })
 hl.bind(mod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:scratch" }), { description = "Move to scratchpad" })
