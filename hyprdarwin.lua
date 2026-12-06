@@ -180,6 +180,7 @@ hl.window_rule({ name = "float-facetime", match = { class = "^com\\.apple\\.Face
 hl.window_rule({ name = "float-finder-ops", match = { class = "^com\\.apple\\.finder$", title = "^(Copy|Move|Connect to Server)" }, float = true })
 hl.window_rule({ name = "float-pip", match = { title = "^Picture[- ]in[- ]Picture$" }, float = true, size = "480 270", move = "monitor_w-500 20" })
 hl.window_rule({ name = "ghostty-ws3", match = { class = "^com\\.mitchellh\\.ghostty$" }, workspace = "3" })
+hl.window_rule({ name = "rex-ws3", match = { class = "^com\\.superlogical\\.rex$" }, workspace = "3" })
 hl.window_rule({ name = "slack-ws5", match = { class = "^com\\.tinyspeck\\.slackmacgap$" }, workspace = "5" })
 hl.window_rule({ name = "whatsapp-ws6", match = { class = "^net\\.whatsapp\\.WhatsApp$" }, workspace = "6" })
 hl.window_rule({ name = "brave-ws7", match = { class = "^com\\.brave\\.Browser$" }, workspace = "7" })
