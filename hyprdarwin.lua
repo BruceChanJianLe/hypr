@@ -13,7 +13,7 @@
 -- Swap in "CMD + ALT" (or anything else) if you prefer.
 local mod = "HYPR"
 
-local terminal = "open -na Ghostty || open -a Terminal"
+local terminal = "open -na Rex || open -na Ghostty || open -a Terminal"
 
 -------------------
 ---- LOOK & FEEL ---
