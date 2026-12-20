@@ -179,12 +179,27 @@ hl.window_rule({ name = "float-settings", match = { class = "^com\\.apple\\.syst
 hl.window_rule({ name = "float-facetime", match = { class = "^com\\.apple\\.FaceTime$" }, float = true })
 hl.window_rule({ name = "float-finder-ops", match = { class = "^com\\.apple\\.finder$", title = "^(Copy|Move|Connect to Server)" }, float = true })
 hl.window_rule({ name = "float-pip", match = { title = "^Picture[- ]in[- ]Picture$" }, float = true, size = "480 270", move = "monitor_w-500 20" })
+
+-- ws 2
+hl.window_rule({ name = "safari-ws2", match = { class = "^com\\.apple\\.Safari$" }, workspace = "2" })
+
+-- ws 3
 hl.window_rule({ name = "ghostty-ws3", match = { class = "^com\\.mitchellh\\.ghostty$" }, workspace = "3" })
 hl.window_rule({ name = "rex-ws3", match = { class = "^com\\.superlogical\\.rex$" }, workspace = "3" })
+
+-- ws 4
+hl.window_rule({ name = "linear-ws4", match = { class = "^com\\.linear$" }, workspace = "4" })
+
+-- ws 5
 hl.window_rule({ name = "slack-ws5", match = { class = "^com\\.tinyspeck\\.slackmacgap$" }, workspace = "5" })
+
+-- ws 6
 hl.window_rule({ name = "whatsapp-ws6", match = { class = "^net\\.whatsapp\\.WhatsApp$" }, workspace = "6" })
+
+-- ws 7
 hl.window_rule({ name = "brave-ws7", match = { class = "^com\\.brave\\.Browser$" }, workspace = "7" })
-hl.window_rule({ name = "safari-ws2", match = { class = "^com\\.apple\\.Safari$" }, workspace = "2" })
+
+-- ws 9
 hl.window_rule({ name = "spotify-ws9", match = { class = "^com\\.spotify\\.client$" }, workspace = "9" })
 
 -- Examples:
